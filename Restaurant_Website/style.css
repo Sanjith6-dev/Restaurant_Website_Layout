@@ -1,0 +1,904 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    background-color: #F5EBDD;
+}
+
+/* 1. Navbar Links */
+.custom-nav {
+    background-color: #B89C65;
+}
+
+.nav-link {
+    color: white !important;
+    font-size: 20px;
+    padding: 12px 20px;
+}
+
+.nav-links {
+    color: black !important;
+    font-size: 20px;
+    padding: 12px 20px;
+    text-decoration: none;
+}
+
+
+/* Equal spacing across all large screens */
+@media (min-width: 992px) {
+    .navbar-nav {
+        width: 100%;
+        display: flex;
+        justify-content: space-evenly;
+        /* EQUAL GAPS */
+        align-items: center;
+    }
+}
+
+/* 1.2 Navabar */
+.container-fluid {
+    padding: 0 50px;
+}
+
+.top-bar {
+    background-color: #D2C5B3;
+    padding: 10px 0;
+}
+
+.brand-title {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.brand-title span {
+    color: #B89C65;
+}
+
+.tagline {
+    font-size: 0.9rem;
+    color: #fff;
+    margin-top: -3px;
+}
+
+.search-box {
+    background-color: #ffffff;
+    border-radius: 40px;
+    padding: 6px 30px;
+    width: 800px;
+    height: 72px;
+}
+
+.search-box input {
+    border: none;
+    background: transparent;
+    width: 100%;
+}
+
+.search-box input:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.search-icon {
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+
+.btn-gold {
+    background-color: #B89C65;
+    color: white;
+    border-radius: 8px;
+    padding: 5px 65px;
+}
+
+.btn-gold:hover {
+    background-color: #B89C65;
+    color: white;
+
+}
+
+@media (max-width: 768px) {
+
+    .container-fluid {
+        padding: 0 30px;
+    }
+
+    .brand-title {
+        font-size: 1rem;
+        font-weight: 700;
+    }
+
+    .search-box {
+        background-color: #ffffff;
+        border-radius: 40px;
+        padding: 6px 30px;
+        width: 300px;
+        height: 55px;
+    }
+
+    .tagline {
+        font-size: 0.6rem;
+        color: #fff;
+        margin-top: -3px;
+    }
+}
+
+
+
+@media (max-width: 480px) {
+    .container-fluid {
+        padding: 0 10px;
+        flex-direction: column;
+    }
+
+    .brand-title {
+        font-size: 1rem;
+        font-weight: 700;
+        text-align: center;
+    }
+
+    .search-box {
+        background-color: #ffffff;
+        border-radius: 40px;
+        padding: 6px 30px;
+        width: 300px;
+        height: 40px;
+    }
+
+    .tagline {
+        font-size: 0.6rem;
+        color: #fff;
+        margin-top: -3px;
+    }
+}
+
+/* 1.3 Hero-Section */
+.hero-section {
+    background: url('Images/bg-1.jpg') center/cover no-repeat;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+/* Optional dark overlay for better text contrast */
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #B89C6580;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-text {
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-align: start;
+}
+
+@media (max-width: 768px) {
+    .hero-text {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-text {
+        font-size: 0.9rem;
+        text-align: left;
+    }
+
+    .hero-section {
+        height: 40vh;
+    }
+}
+
+
+/* 1.4 Slider */
+.head2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #1E1E1E;
+    font-size: 32px;
+}
+
+.slider-wrapper {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.slider-track {
+    display: flex;
+    gap: 20px;
+    width: max-content;
+    animation: moveLeftRight 14s infinite ease-in-out alternate;
+}
+
+.card {
+    width: 700px;
+    height: 440px;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    flex-shrink: 0;
+    background-color: transparent;
+    border: none;
+    margin-bottom: 50px;
+}
+
+.card img {
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card p {
+    font-size: 28px;
+    margin-top: 20px;
+    font-weight: 600;
+    text-align: start;
+}
+
+/* Animation: Move left → right → left */
+@keyframes moveLeftRight {
+    0% {
+        transform: translateX(-10%);
+    }
+
+    100% {
+        transform: translateX(-65%);
+    }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .card {
+        width: 160px;
+    }
+
+    .card img {
+        height: 120px;
+    }
+}
+
+
+/* 1.5 How it works*/
+.how-it-works-section {
+    background-color: #f4eadc;
+    /* soft beige */
+    padding: 60px 0;
+}
+
+/* Title styling */
+.how-it-works-section h2 {
+    font-weight: 700;
+    margin-bottom: 50px;
+}
+
+/* Icons */
+.step-icon {
+    max-width: 80px;
+    margin-bottom: 20px;
+}
+
+/* Text under icons */
+.how-it-works-section p {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0;
+    color: #000;
+}
+
+/* Mobile tweaks */
+@media (max-width: 480px) {
+    .how-it-works-section p {
+        font-size: 1rem;
+    }
+}
+
+
+/* 1.6 Customer Review */
+.review-bg {
+    background: url('Images/cr.png') center/cover no-repeat;
+    height: 380px;
+    width: 100%;
+    color: white;
+    text-align: center;
+    padding-top: 50px;
+    letter-spacing: 2px;
+}
+
+/* 1.8 Subscribe */
+.offer-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.offer-heading {
+    font-size: 2.2rem;
+    font-weight: 700;
+    text-align: start;
+    margin-bottom: 30px;
+    padding-left: 30px;
+    margin-top: 40px;
+}
+
+.offer-input {
+    width: 450px;
+    padding: 12px 16px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.offer-input:focus {
+    outline: none;
+    box-shadow: none;
+    border-color: #b99a60;
+}
+
+.offer-btn {
+    background: #b99a60;
+    color: #fff;
+    padding: 12px 34px;
+    font-size: 1rem;
+    border-radius: 6px;
+    border: none;
+    margin-left: 20px;
+}
+
+.offer-btn:hover {
+    background: #a78953;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    .offer-heading {
+        font-size: 1.8rem;
+    }
+
+    .offer-input {
+        max-width: 250px;
+    }
+}
+
+
+/* 1.10 Footer */
+footer.custom-footer {
+    background-color: #B89C65;
+    color: #ffffff;
+}
+
+footer.custom-footer h5 {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+footer.custom-footer a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 20px;
+    line-height: 2.5rem;
+}
+
+
+footer.custom-footer hr {
+    border-top: 4px solid white;
+}
+
+.bottom-links {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+/* ---------- RESPONSIVE TWEAKS ---------- */
+@media (max-width: 768px) {
+    footer.custom-footer h5 {
+        font-size: 20px;
+    }
+
+    footer.custom-footer a {
+        font-size: 16px;
+    }
+
+    .bottom-links {
+        font-size: 16px;
+    }
+}
+
+
+
+/* 2.3 Hero-Section */
+.hero-section1 {
+    background: url('Images/bg-2.jpg') center/cover no-repeat;
+    height: 60vh;
+}
+
+/* Restaurants Collections */
+.collection-card img {
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.collection-card {
+    border-radius: 15px;
+    height: 420px;
+    overflow: hidden;
+    background: #fff;
+    transition: 0.3s;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+a.card-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* 3.3 Hero-Section */
+.hero-section2 {
+    background: url('Images/bg-3.jpg') center/cover no-repeat;
+    height: 60vh;
+}
+
+/*3.4 Buffet Details */
+.title-section {
+    padding: 40px 0;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.restaurant-card {
+    border-radius: 10px;
+    overflow: hidden;
+    height: 296px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.wishlist-icon {
+    font-size: 32px;
+    color: #b28b57;
+    cursor: pointer;
+}
+
+.rating i {
+    color: #F0FF99;
+    font-size: 16px;
+}
+
+.buffet-a {
+    text-decoration: none;
+    color: #000;
+}
+
+.paragraph1 {
+    color: #B89C65
+}
+
+
+/* 4.3 Hero-Section */
+.rest-card {
+    height: 400px;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.08);
+}
+
+.rest-img {
+    height: 100%;
+    object-fit: cover;
+}
+
+.heart-icon {
+    font-size: 28px;
+    color: #c7a262;
+    cursor: pointer;
+}
+
+.stars {
+    color: #d4ff00;
+    font-size: 22px;
+}
+
+@media (max-width: 768px) {
+    .rest-img {
+        height: 250px;
+        width: 100%;
+    }
+}
+
+/* 4.4 Tab-Heading */
+.custom-tab {
+    font-size: 28px;
+    font-weight: 600;
+    text-align: center;
+    padding: 25px 0;
+    border: 1px solid #000;
+    cursor: pointer;
+    margin-top: 4px;
+}
+
+.custom-tab:last-child {
+    border-right: none;
+}
+
+.active-tab {
+    border-bottom: 8px solid #B89C65;
+}
+
+@media(max-width: 768px) {
+    .custom-tab {
+        font-size: 20px;
+        padding: 18px 0;
+    }
+}
+
+
+/* 4.5 Overview */
+.section-title {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.label-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.map-box img {
+    width: 100%;
+    height: 250px;
+    border-radius: 6px;
+}
+
+.reserve-btn {
+    background: #B89C65;
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 6px;
+    font-size: 18px;
+    border: none;
+}
+
+.reserve-btn:hover {
+    background: #a38846;
+    color: #fff;
+}
+
+hr {
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+
+/*5.5 Overview */
+.menu-head {
+    text-decoration: none;
+    font-size: 24px;
+    color: #000;
+}
+
+.menu-heads {
+    text-decoration: none;
+    font-size: 24px;
+    background-color: #B89C65;
+    padding: 20px 70px;
+    border-radius: 16px;
+    color: #fff;
+}
+
+/*5.6 Desserts View*/
+.product-card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    border: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.product-img {
+    height: 260px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.wish-icon {
+    font-size: 30px;
+    color: #c39f76;
+    cursor: pointer;
+}
+
+.add-btn {
+    background-color: #B89C65;
+    border: none;
+    padding: 10px 60px;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.price-icon {
+    font-size: 22px;
+}
+
+
+
+/* whitelist-order */
+.title-head {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    margin: 30px 0;
+}
+
+.card-box {
+    padding: 40px;
+    border-radius: 16px;
+    position: relative;
+    height: 350px;
+    width: 700px;
+}
+
+.order-image {
+    height: 350px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.heart-icon {
+    position: absolute;
+    right: 25px;
+    top: 20px;
+    font-size: 28px;
+    color: #b29a63;
+    cursor: pointer;
+}
+
+.food-title {
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.food-desc {
+    font-size: 16px;
+    color: #6d6d6d;
+    line-height: 1.5;
+    margin-bottom: 22px;
+}
+
+.price {
+    font-size: 26px;
+    font-weight: 700;
+    color: #b79b5c;
+    margin-bottom: 25px;
+}
+
+.add {
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: right;
+}
+
+.add span {
+    font-size: 26px;
+    font-weight: 700;
+    padding-left: 5px;
+}
+
+/* ORDER BOX */
+.order-box {
+    padding: 35px;
+    border-radius: 14px;
+    text-align: left;
+}
+
+.order-title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.line {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #000;
+}
+
+.total-line {
+    font-size: 24px;
+    font-weight: 800;
+    color: #000;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.btn-pay {
+    background: #b89c65;
+    color: white;
+    border: none;
+    padding: 14px;
+    width: 80%;
+    font-size: 20px;
+    border-radius: 10px;
+    margin-top: 40px;
+    text-decoration: none;
+}
+
+
+/*7.4 Reservation-table Hero */
+.hero-section3 {
+    background: url('Images/reservation-bg.jpg') center/cover no-repeat;
+    height: 50vh;
+}
+
+.reservation-table {
+    text-align: center;
+    padding: 60px;
+    background-color: #B89C65;
+
+}
+
+.reservation-headers {
+    font-size: 32px;
+    color: white;
+}
+
+/* 7.5 Reservation Location */
+.gold-border {
+    border: 2px solid #c4a86f;
+    border-radius: 8px;
+    padding: 10px 12px;
+}
+
+label {
+    font-weight: 600;
+    color: #000;
+    font-size: 1.1rem;
+    margin-bottom: 6px;
+}
+
+.submit-btn {
+    background-color: #b9975b;
+    color: white;
+    font-weight: 600;
+    padding: 14px 30px;
+    border-radius: 10px;
+    border: none;
+    width: 100%;
+    font-size: 1.2rem;
+}
+
+/* 8.4 Payment Methods */
+.drop-btn {
+    border: none;
+    background-color: transparent;
+}
+
+.drop-btn:hover {
+    border: none;
+    background-color: transparent;
+}
+
+.card-box {
+    max-width: 800px;
+}
+
+.payment-img {
+    height: 100vh;
+    width: 100%;
+    object-fit: cover;
+}
+
+
+/*9.3 Order Confirmation */
+.confirmation-section {
+    padding: 30px 0px;
+    text-align: center;
+}
+
+.confirmation-section h3 {
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+.email-text {
+    margin-top: 15px;
+    font-size: 1.1rem;
+}
+
+.image-section img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+
+}
+
+
+/* 10.3 About Us */
+.about-para {
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    line-height: 35px;
+}
+
+
+/*11.3 Contact Us */
+.contact-container {
+    background: white;
+    border-radius: 35px;
+    padding: 50px;
+    max-width: 1100px;
+}
+
+.form-control,
+textarea {
+    border: 2px solid #c9a66b !important;
+    border-radius: 10px;
+}
+
+.submit-btn {
+    background-color: #c0a064;
+    color: white;
+    padding: 12px 40px;
+    font-size: 18px;
+    border-radius: 12px;
+}
+
+.submit-btn:hover {
+    background-color: #a58952;
+    color: white;
+}
+
+.support-text {
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.helpline {
+    font-size: 20px;
+}
+
+/* 11.4 Contact Bg */
+.contact-bg{
+    background: url('Images/contact.jpg') center/cover no-repeat;
+    height:500px;
+}
+
+/* 12.3 Blog */
+.blog-img{
+    background: url('Images/blog.png') center/cover no-repeat;
+    height:600px;
+}
+
